@@ -1,0 +1,33 @@
+{
+	"folders": [
+		{
+			"name": "test",
+			"path": "test"
+		},
+		{
+			"path": "breast_cancer"
+		},
+		{
+			"path": "../../ESP32/C/test_esp32"
+		},
+		{
+			"path": "../../ESP32/C/test_esp-idf"
+		},
+		{
+			"path": "heart_rf"
+		},
+		{
+			"path": "../../ESP32/C/cancer_mlp"
+		},
+		{
+			"path": "../../ESP32/C/mnist_mlp_8"
+		},
+		{
+			"path": "../../ESP32/C/har_rnn"
+		},
+		{
+			"path": "../../STM32/test-stm32"
+		}
+	],
+	"settings": {}
+}
